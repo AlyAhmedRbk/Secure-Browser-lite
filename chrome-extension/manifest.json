@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SecureBrowse Lite",
+  "description": "URL and File Threat Detection using VirusTotal",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SecureBrowse Lite"
+  },
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*"
+  ]
+}
