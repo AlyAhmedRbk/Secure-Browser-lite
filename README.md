@@ -110,6 +110,7 @@ Get your free VirusTotal API key from: https://www.virustotal.com/gui/my-apikey
 ```
 The server will start at http://localhost:5000
 <img width="1855" height="933" alt="image" src="https://github.com/user-attachments/assets/506fed54-4c8e-477c-9a56-772988cfb7b1" />
+<img width="402" height="308" alt="image" src="https://github.com/user-attachments/assets/49d4e0d5-9186-4c99-a91f-9d6abea45467" />
 
 ## 6. Load Chrome Extension
 
@@ -130,26 +131,26 @@ Click "View Scan History" to open the full dashboard
 
 
 ## 📋 API Endpoints
-Method,Endpoint,Description
-POST,/api/scan-url,Scan a URL
-POST,/api/scan-file,Scan an uploaded file
-GET,/api/history,Get scan history as JSON
-GET,/dashboard,View beautiful web dashboard
+- Method,Endpoint,Description
+- POST,/api/scan-url,Scan a URL
+- POST,/api/scan-file,Scan an uploaded file
+- GET,/api/history,Get scan history as JSON
+- GET,/dashboard,View beautiful web dashboard
 
 
 ## 🛠 Technologies Used
-Backend: Flask, SQLAlchemy, PyMySQL
-Frontend: Chrome Manifest V3, HTML, CSS, JavaScript
-Database: MySQL
-Threat Intelligence: VirusTotal API v3
+- Backend: Flask, SQLAlchemy, PyMySQL
+- Frontend: Chrome Manifest V3, HTML, CSS, JavaScript
+- Database: MySQL
+- Threat Intelligence: VirusTotal API v3
 
 
 ## 📌 Future Improvements
-Auto-scan on page load
-Export history to CSV
-Dark mode support
-Charts and analytics
-Docker + Docker Compose support
+- Auto-scan on page load
+- Export history to CSV
+- Dark mode support
+- Charts and analytics
+- Docker + Docker Compose support
 
 
 Made with ❤️ for secure web browsing and learning
